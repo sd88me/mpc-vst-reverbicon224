@@ -1,0 +1,9 @@
+[
+ {
+  "version": "1.0.0",
+  "device": "MPC Live III (Gen2)",
+  "firmware": "MPC OS 3.10.1",
+  "date": "2026-11-17",
+  "note": "Loads, skin and LED readout draw; about 18% of one core (p99 23%). The Force (armv7) build is not yet tried on a device."
+ }
+]
